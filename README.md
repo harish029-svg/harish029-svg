@@ -1,35 +1,241 @@
 <h1 align="center">Hi 👋, I'm Harish Suthar</h1>
-<h3 align="center">Aspiring Full-Stack Developer | CSE Student | Problem Solver | Building with MERN & AI</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harish029-svg&label=Profile%20views&color=0e75b6&style=flat" alt="harish029-svg" /> </p>
+<h3 align="center">
+  Aspiring Full-Stack Developer • CSE Student • Problem Solver • MERN & AI Enthusiast
+</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harish029-svg" alt="harish029-svg" /></a> </p>
-
-- 🔭 I’m currently working on [3D Portfolio](https://github.com/harish029-svg/3D-Portfolio)
-
-- 🌱 I’m currently learning **🌱 Currently learning Advanced Backend Development, React.js, APIs & System Design**
-
-- 👨‍💻 All of my projects are available at [https://github.com/harish029-svg](https://github.com/harish029-svg)
-
-- 💬 Ask me about **Web Development • MERN Stack • React.js • Node.js • C++ DSA • AI & Automation • Building Projects**
-
-- 📫 How to reach me **harissh029@gmail.com**
-
-- ⚡ Fun fact **I debug code better after pretending the bug doesn't exist. 😭**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/harissh029" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="harissh029" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/harish-suthar09" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harish-suthar09" height="30" width="40" /></a>
-<a href="https://instagram.com/harissh03_here" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="harissh03_here" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/harry029/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/harry029/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/harish029-svg">
+    <img src="https://komarev.com/ghpvc/?username=harish029-svg&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/harish029-svg?tab=followers">
+    <img src="https://img.shields.io/github/followers/harish029-svg?label=Followers&style=flat" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/harish029-svg?tab=repositories">
+    <img src="https://img.shields.io/github/stars/harish029-svg?label=Stars&style=flat" alt="GitHub Stars"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harish029-svg&show_icons=true&locale=en&layout=compact" alt="harish029-svg" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harish029-svg&show_icons=true&locale=en" alt="harish029-svg" /></p>
+I'm a Computer Science & Engineering student passionate about building **real-world web applications**, solving problems with **C++**, and exploring **AI-powered solutions**.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harish029-svg&" alt="harish029-svg" /></p>
+* 🔭 Currently working on **3D Portfolio & Full-Stack Projects**
+* 🌱 Currently learning **Advanced Backend Development, REST APIs & System Design**
+* 💻 Practicing **Data Structures & Algorithms using C++**
+* 🤖 Exploring **AI Integration & AI-powered applications**
+* 🚀 Interested in **MERN Stack, Backend Engineering, AI & Automation**
+* 🧩 Love turning ideas into practical, scalable applications
+* 🤝 Open to collaborating on **Full-Stack, AI & Open-Source projects**
+* 📫 Reach me at **[harissh029@gmail.com](mailto:harissh029@gmail.com)**
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,java,js,python,html,css" />
+</p>
+
+### 🎨 Frontend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+</p>
+
+### ⚙️ Backend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Databases
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,linux,vscode" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏛️ E-Grievance Redressal Portal
+
+A MERN-based platform designed to simplify grievance registration, tracking and management between citizens and government officers.
+
+**Tech:** React • Node.js • Express • MongoDB
+
+<a href="https://github.com/harish029-svg/E-Grievance-Redressal-Portal">
+  <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+
+<td width="50%">
+
+### 🤖 Voidra AI
+
+An AI-powered developer tool focused on code debugging, generation and enhancement.
+
+**Tech:** JavaScript • Python • AI • APIs
+
+<a href="https://voidra-ai.vercel.app/">
+  <img src="https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel" />
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🌍 Urban Tourism Optimizer
+
+A web application focused on improving tourism planning and travel experiences using technology.
+
+**Tech:** Web Development • APIs • JavaScript
+
+</td>
+
+<td width="50%">
+
+### 🌐 3D Portfolio
+
+My interactive developer portfolio featuring a modern 3D web experience.
+
+**Tech:** React • Three.js • JavaScript
+
+<a href="https://github.com/harish029-svg/3D-Portfolio">
+  <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=harish029-svg&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harish029-svg&layout=compact&langs_count=8&hide_border=true" height="180"/>
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=harish029-svg&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+# 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=harish029-svg&hide_border=true&area=true" alt="Contribution Activity Graph"/>
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=harish029-svg&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies"/>
+</p>
+
+---
+
+# 💻 LeetCode Analytics
+
+<p align="center">
+  <a href="https://leetcode.com/u/harry029/">
+    <img src="https://leetcard.jacoblin.cool/harry029?theme=dark&font=baloo&ext=heatmap" alt="LeetCode Stats"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/harry029/">
+    <img src="https://img.shields.io/badge/LeetCode-View%20Profile-orange?style=for-the-badge&logo=leetcode" />
+  </a>
+</p>
+
+---
+
+# 📚 Currently Learning
+
+```text
+Advanced Backend Development
+        ↓
+REST APIs & Authentication
+        ↓
+Database Design
+        ↓
+System Design
+        ↓
+AI API Integration
+        ↓
+Scalable Full-Stack Applications
+```
+
+---
+
+# 🎯 2026 Goals
+
+* [ ] Become a strong Full-Stack Developer
+* [ ] Strengthen DSA & problem-solving skills
+* [ ] Build production-ready MERN applications
+* [ ] Learn System Design fundamentals
+* [ ] Build more AI-powered applications
+* [ ] Contribute to Open Source
+* [ ] Build and deploy impactful projects
+
+---
+
+# 🤝 Let's Connect
+
+<p align="center">
+
+<a href="https://github.com/harish029-svg">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/harish-suthar09">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/harry029/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="mailto:harissh029@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+  <i>💡 "Build. Break. Learn. Repeat."</i>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
